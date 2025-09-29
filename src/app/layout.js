@@ -12,8 +12,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Office Chair",
-  description: "Office Chair Demo",
+  title: "Model Viewer",
+  description: "Demo",
 };
 
 export default function RootLayout({ children }) {
